@@ -342,6 +342,7 @@ button:hover {
   --azul-claro: #4fc3ff;
   --texto: #e6edf7;
   --texto-suave: #a9b6c9;
+  --texto-oscuro: #111827;
 }
 
 body {
@@ -354,24 +355,30 @@ body {
 }
 
 .topmenu {
-  color: #e6f0ff;
+  color: var(--texto-oscuro);
+  font-weight: 600;
 }
 
 .topmenu:hover {
   color: white;
   font-weight: bolder;
   text-decoration: underline;
-  text-decoration-color: white;
   text-decoration-thickness: 3px;
 }
 
 .profile_name {
-  color: #e8f4ff;
+  color: var(--texto-oscuro);
+  font-weight: bold;
   font-size: 30px;
 }
 
 .contact_info {
-  color: #e6f0ff;
+  color: var(--texto-oscuro);
+  font-weight: normal;
+}
+
+.contact_info img {
+  filter: brightness(0) opacity(0.85);
 }
 
 h2, #about-me h1 {
