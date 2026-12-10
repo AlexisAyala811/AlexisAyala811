@@ -334,3 +334,138 @@ button:hover {
   text-align: center;
   cursor: pointer;
 }
+/* ===== Paleta vibrante ===== */
+:root {
+  --morado: #7b2ff7;
+  --rosa: #f107a3;
+  --naranja: #ff8a00;
+  --turquesa: #00c9a7;
+  --degradado: linear-gradient(120deg, #7b2ff7 0%, #f107a3 55%, #ff8a00 100%);
+}
+
+body {
+  background: #fdf7ff;
+}
+
+#home {
+  background: var(--degradado);
+  box-shadow: 0 6px 20px rgba(241, 7, 163, 0.35);
+}
+
+.topmenu {
+  color: #fff3d6;
+}
+
+.topmenu:hover {
+  color: white;
+  font-weight: bolder;
+  text-decoration: underline;
+  text-decoration-color: #ffe14d;
+  text-decoration-thickness: 3px;
+}
+
+.profile_name {
+  color: #fff7d6;
+  font-size: 30px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+h2, #about-me h1 {
+  background: var(--degradado);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+#about-me p {
+  color: #4a3b5c;
+}
+
+.profile_image {
+  border: 6px solid transparent;
+  background: var(--degradado) border-box;
+  box-shadow: 0 10px 30px rgba(123, 47, 247, 0.35);
+}
+
+.skill {
+  border: none;
+  border-top: 6px solid var(--turquesa);
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(123, 47, 247, 0.18);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.skill:nth-child(3n+2) { border-top-color: var(--rosa); }
+.skill:nth-child(3n+3) { border-top-color: var(--naranja); }
+
+.skill:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(241, 7, 163, 0.3);
+}
+
+.project-card {
+  border-left: 5px solid var(--rosa);
+  padding-left: 15px;
+}
+
+.project-card h3 a:hover {
+  color: var(--rosa);
+}
+
+.projects-container hr {
+  border: none;
+  height: 2px;
+  background: var(--degradado);
+  opacity: 0.5;
+}
+
+.recommendation {
+  border: 2px solid transparent;
+  background: linear-gradient(#fff, #fff) padding-box, var(--degradado) border-box;
+  box-shadow: 0 8px 20px rgba(123, 47, 247, 0.15);
+}
+
+.recommendation span {
+  color: var(--rosa);
+  font-size: 28px;
+}
+
+fieldset {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(123, 47, 247, 0.15);
+}
+
+button {
+  border: none;
+  color: #fff;
+  background: var(--degradado);
+  box-shadow: 0 6px 16px rgba(241, 7, 163, 0.35);
+}
+
+button:hover {
+  border: none;
+  background: linear-gradient(120deg, #ff8a00 0%, #f107a3 50%, #7b2ff7 100%);
+}
+
+.iconbutton {
+  background: var(--degradado);
+  box-shadow: 0 6px 16px rgba(241, 7, 163, 0.45);
+}
+
+.popup {
+  background: linear-gradient(160deg, #ffe3f5 0%, #ffe9cc 100%);
+  border: 2px solid var(--rosa);
+  box-shadow: 0 16px 40px rgba(123, 47, 247, 0.35);
+}
+
+.popup button {
+  border: none;
+  color: #fff;
+  background: var(--degradado);
+}
+
+.popup button:hover {
+  border: none;
+  color: #fff;
+}
