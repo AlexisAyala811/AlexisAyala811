@@ -106,7 +106,9 @@ h2 {
 }
 
 .profile_image {
-  width: 550px;
+  width: 420px;
+  border-radius: 50%;
+  margin: 40px 60px !important;
   height: fit-content;
   vertical-align: middle;
   margin: 5px;
@@ -175,6 +177,16 @@ h2 {
 .project-card {
   margin: 0 15px 15px 30px;
   padding-bottom: 5px;
+}
+
+.project-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.project-card h3 a:hover {
+  color: #7600bc;
+  text-decoration: underline;
 }
 
 .project-card h3 {
