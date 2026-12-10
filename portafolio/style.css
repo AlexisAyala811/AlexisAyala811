@@ -334,7 +334,7 @@ button:hover {
   text-align: center;
   cursor: pointer;
 }
-/* ===== Paleta negro y azul ===== */
+/* ===== Tema negro y azul (colores sólidos) ===== */
 :root {
   --negro: #0a0d14;
   --negro-tarjeta: #121826;
@@ -342,7 +342,6 @@ button:hover {
   --azul-claro: #4fc3ff;
   --texto: #e6edf7;
   --texto-suave: #a9b6c9;
-  --degradado: linear-gradient(120deg, #05070c 0%, #0b2a5b 55%, #1e88ff 100%);
 }
 
 body {
@@ -351,38 +350,32 @@ body {
 }
 
 #home {
-  background: var(--degradado);
-  box-shadow: 0 6px 24px rgba(30, 136, 255, 0.35);
-  border-bottom: 2px solid var(--azul);
+  background: var(--azul);
 }
 
 .topmenu {
-  color: #c9dcf5;
+  color: #e6f0ff;
 }
 
 .topmenu:hover {
   color: white;
   font-weight: bolder;
   text-decoration: underline;
-  text-decoration-color: var(--azul-claro);
+  text-decoration-color: white;
   text-decoration-thickness: 3px;
 }
 
 .profile_name {
   color: #e8f4ff;
   font-size: 30px;
-  text-shadow: 0 2px 8px rgba(30, 136, 255, 0.6);
 }
 
 .contact_info {
-  color: var(--texto-suave);
+  color: #e6f0ff;
 }
 
 h2, #about-me h1 {
-  background: linear-gradient(90deg, #4fc3ff 0%, #1e88ff 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--azul);
 }
 
 #about-me p {
@@ -391,7 +384,6 @@ h2, #about-me h1 {
 
 .profile_image {
   border: 5px solid var(--azul);
-  box-shadow: 0 0 35px rgba(30, 136, 255, 0.55);
 }
 
 .skill {
@@ -399,8 +391,8 @@ h2, #about-me h1 {
   border-top: 5px solid var(--azul);
   background: var(--negro-tarjeta);
   color: var(--texto);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.6);
-  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: none;
+  transition: transform 0.2s;
 }
 
 .skill img {
@@ -415,7 +407,6 @@ h2, #about-me h1 {
 
 .skill:hover {
   transform: translateY(-6px);
-  box-shadow: 0 12px 30px rgba(30, 136, 255, 0.45);
 }
 
 .project-card {
@@ -445,7 +436,6 @@ h2, #about-me h1 {
   border: 1px solid var(--azul);
   background: var(--negro-tarjeta);
   color: var(--texto);
-  box-shadow: 0 8px 22px rgba(30, 136, 255, 0.18);
 }
 
 .recommendation span {
@@ -457,7 +447,6 @@ fieldset {
   background: var(--negro-tarjeta);
   border: 1px solid #1f3a66;
   border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(30, 136, 255, 0.2);
 }
 
 .introduction {
@@ -474,25 +463,22 @@ input, textarea {
 button {
   border: none;
   color: #fff;
-  background: linear-gradient(90deg, #0b5ed7 0%, #1e88ff 100%);
-  box-shadow: 0 6px 18px rgba(30, 136, 255, 0.45);
+  background: var(--azul);
 }
 
 button:hover {
   border: none;
-  background: linear-gradient(90deg, #1e88ff 0%, #4fc3ff 100%);
+  background: #0b5ed7;
 }
 
 .iconbutton {
   background: var(--azul);
-  box-shadow: 0 0 20px rgba(30, 136, 255, 0.7);
 }
 
 .popup {
   background: var(--negro-tarjeta);
   color: var(--texto);
   border: 2px solid var(--azul);
-  box-shadow: 0 16px 45px rgba(30, 136, 255, 0.45);
 }
 
 .popup img {
@@ -502,7 +488,7 @@ button:hover {
 .popup button {
   border: none;
   color: #fff;
-  background: linear-gradient(90deg, #0b5ed7 0%, #1e88ff 100%);
+  background: var(--azul);
 }
 
 .popup button:hover {
