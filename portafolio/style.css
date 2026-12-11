@@ -334,20 +334,45 @@ button:hover {
   text-align: center;
   cursor: pointer;
 }
-/* ===== Tema negro y azul (colores sólidos) ===== */
+/* ===== Tema negro y azul (colores sólidos) con modo claro / oscuro ===== */
+/* Modo oscuro (por defecto) */
 :root {
-  --negro: #0a0d14;
-  --negro-tarjeta: #121826;
-  --azul: #1e88ff;
-  --azul-claro: #4fc3ff;
-  --texto: #e6edf7;
-  --texto-suave: #a9b6c9;
-  --texto-oscuro: #111827;
+  --fondo: #0b1120;
+  --tarjeta: #111a2e;
+  --borde: #22304a;
+  --campo: #0d1526;
+  --azul: #3b82f6;
+  --azul-hover: #2563eb;
+  --azul-acento: #60a5fa;
+  --texto: #e5ecf6;
+  --texto-suave: #9fb0c8;
+  --texto-barra: #0b1120;
+  --titulo: #3b82f6;
+}
+
+/* Modo claro */
+[data-theme="light"] {
+  --fondo: #f4f7fc;
+  --tarjeta: #ffffff;
+  --borde: #d6e0ee;
+  --campo: #f8fafd;
+  --azul: #3b82f6;
+  --azul-hover: #2563eb;
+  --azul-acento: #1d4ed8;
+  --texto: #0f172a;
+  --texto-suave: #475569;
+  --texto-barra: #0b1120;
+  --titulo: #1d4ed8;
+}
+
+html {
+  background: var(--fondo);
 }
 
 body {
-  background: var(--negro);
+  background: var(--fondo);
   color: var(--texto);
+  transition: background 0.3s, color 0.3s;
 }
 
 #home {
@@ -355,7 +380,7 @@ body {
 }
 
 .topmenu {
-  color: var(--texto-oscuro);
+  color: var(--texto-barra);
   font-weight: 600;
 }
 
@@ -367,13 +392,13 @@ body {
 }
 
 .profile_name {
-  color: var(--texto-oscuro);
+  color: var(--texto-barra);
   font-weight: bold;
   font-size: 30px;
 }
 
 .contact_info {
-  color: var(--texto-oscuro);
+  color: var(--texto-barra);
   font-weight: normal;
 }
 
@@ -381,8 +406,31 @@ body {
   filter: brightness(0) opacity(0.85);
 }
 
+/* Botón modo claro / oscuro */
+.theme-toggle {
+  display: inline-block;
+  width: auto;
+  margin: 0 0 0 20px;
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 20px;
+  border: 2px solid var(--texto-barra);
+  background: transparent;
+  color: var(--texto-barra);
+  vertical-align: middle;
+}
+
+.theme-toggle:hover {
+  display: inline-block;
+  margin: 0 0 0 20px;
+  border: 2px solid white;
+  background: var(--texto-barra);
+  color: white;
+}
+
 h2, #about-me h1 {
-  color: var(--azul);
+  color: var(--titulo);
 }
 
 #about-me p {
@@ -394,9 +442,9 @@ h2, #about-me h1 {
 }
 
 .skill {
-  border: 1px solid #1f2a3d;
+  border: 1px solid var(--borde);
   border-top: 5px solid var(--azul);
-  background: var(--negro-tarjeta);
+  background: var(--tarjeta);
   color: var(--texto);
   box-shadow: none;
   transition: transform 0.2s;
@@ -414,6 +462,7 @@ h2, #about-me h1 {
 
 .skill:hover {
   transform: translateY(-6px);
+  border-color: var(--azul);
 }
 
 .project-card {
@@ -426,7 +475,7 @@ h2, #about-me h1 {
 }
 
 .project-card h3 a:hover {
-  color: var(--azul-claro);
+  color: var(--azul-acento);
 }
 
 .project-card li {
@@ -436,23 +485,23 @@ h2, #about-me h1 {
 .projects-container hr {
   border: none;
   height: 1px;
-  background: #1f3a66;
+  background: var(--borde);
 }
 
 .recommendation {
   border: 1px solid var(--azul);
-  background: var(--negro-tarjeta);
+  background: var(--tarjeta);
   color: var(--texto);
 }
 
 .recommendation span {
-  color: var(--azul-claro);
+  color: var(--azul-acento);
   font-size: 28px;
 }
 
 fieldset {
-  background: var(--negro-tarjeta);
-  border: 1px solid #1f3a66;
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
   border-radius: 16px;
 }
 
@@ -461,10 +510,14 @@ fieldset {
 }
 
 input, textarea {
-  background: #0d1320;
+  background: var(--campo);
   color: var(--texto);
-  border: 1px solid #2a3c5c;
+  border: 1px solid var(--borde);
   border-radius: 6px;
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid var(--azul);
 }
 
 button {
@@ -475,7 +528,7 @@ button {
 
 button:hover {
   border: none;
-  background: #0b5ed7;
+  background: var(--azul-hover);
 }
 
 .iconbutton {
@@ -483,13 +536,17 @@ button:hover {
 }
 
 .popup {
-  background: var(--negro-tarjeta);
+  background: var(--tarjeta);
   color: var(--texto);
   border: 2px solid var(--azul);
 }
 
 .popup img {
   filter: invert(1);
+}
+
+[data-theme="light"] .popup img {
+  filter: none;
 }
 
 .popup button {
@@ -501,4 +558,5 @@ button:hover {
 .popup button:hover {
   border: none;
   color: #fff;
+  background: var(--azul-hover);
 }
