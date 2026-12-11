@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexis Ayala - Portafolio</title>
+    <link rel="stylesheet" href="./style.css"/>
+    <script src="./script.js"></script>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav>
+      <div id="home">
+        <div class="profile_name">
+          Alexis Ayala
+          <div class="contact_info">
+            <img src="html_finalprojimages/envelope.png" alt="Correo"/>
+          alexis.ayala.27@unsch.edu.pe
+        </div>
+        <div style="clear:both;"></div>
+        <div class="contact_info">
+          <img src="html_finalprojimages/phone.png" alt="Teléfono"/>
+          +51 989 694 800
+
+        </div>
+        </div>
+        <div class="topdiv">
+          <a class="topmenu" href="#about-me">Sobre mí</a>
+          <a class="topmenu" href="#skills">Habilidades</a>
+          <a class="topmenu" href="#projects">Proyectos</a>
+          <a class="topmenu" href="#recommendations">Recomendaciones</a>
+          <button id="theme_toggle" class="theme-toggle" onclick="toggleTheme()">☀️ Modo claro</button>
+        </div>
+      </div>    
+    </nav>
+
+    <!-- About Me -->
+    <section id="about-me" class="container">
+      <div>
+        <img src="html_finalprojimages/foto_perfil.jpg" class="profile_image" alt="Foto de perfil de Alexis Ayala"/>
+      </div>
+
+      <div>
+          <h1>
+            ¡Hola, soy Alexis Ayala! <img src="html_finalprojimages/waving-hand.png" width="60px" alt="Mano saludando"/>
+          </h1>
+          <p>
+            Soy desarrollador front-end y estudiante de Ingeniería de Sistemas. Me apasiona construir
+            interfaces web modernas, accesibles y fáciles de usar con HTML, CSS, JavaScript y React.
+            Actualmente estoy aprendiendo DevOps y buenas prácticas de desarrollo, y también trabajo con C# y .NET.
+          </p>
+      </div>
+    </section>
+              
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Habilidades</h2>
+      <div style="clear:both;"></div>
+
+      <div class="all_skills">
+        <div class="skill">
+          <img src="html_finalprojimages/html5.png" alt="HTML5"/>
+          <h6>HTML</h6>
+          <p>2 años de experiencia</p>
+        </div>  
+
+        <div class="skill">
+          <img src="html_finalprojimages/js.jpeg" alt="JavaScript"/>
+          <h6>JavaScript</h6>
+          <p>2 años de experiencia</p>
+        </div>  
+
+        <div class="skill">
+          <img src="html_finalprojimages/CSS3.png" alt="CSS3"/>
+          <h6>CSS</h6>
+          <p>2 años de experiencia</p>
+        </div>
+
+        <div class="skill">
+          <img src="html_finalprojimages/react.png" alt="React"/>
+          <h6>React</h6>
+          <p>1 año de experiencia</p>
+        </div>
+
+        <div class="skill">
+          <img src="html_finalprojimages/node.png" alt="Node.js"/>
+          <h6>Node.js</h6>
+          <p>1 año de experiencia</p>
+        </div>
+
+        <div class="skill">
+          <img src="html_finalprojimages/java.png" alt="Java"/>
+          <h6>Java</h6>
+          <p>1 año de experiencia</p>
+        </div>
+
+      </div>
+    </section>
+          
+    <!-- Projects -->
+    <section class="projects" id="projects">
+      <h2>
+        Proyectos
+      </h2>
+      <div style="clear:both;"></div>
+
+        <div id="projects-container" class="projects-container">
+          <div class="project-card">
+            <h3><a href="https://github.com/AlexisAyala811/mercado-mayorista-app" target="_blank">Mercado Mayorista App</a></h3>
+            <ul>
+              <li>Aplicación web en TypeScript para un mercado mayorista.</li>
+            </ul>
+          </div>
+          <hr>
+          <div class="project-card">
+            <h3><a href="https://github.com/AlexisAyala811/gestion-comercial-mayoristas-papa" target="_blank">Gestión Comercial de Mayoristas de Papa</a></h3>
+            <ul>
+              <li>Sistema en TypeScript para la gestión comercial de mayoristas de papa.</li>
+            </ul>
+          </div>
+          <hr>
+          <div class="project-card">
+            <h3><a href="https://github.com/AlexisAyala811/Marketplace-arquitSoft-02-AyalaCubaAlexis." target="_blank">Marketplace (Arquitectura de Software)</a></h3>
+            <ul>
+              <li>Marketplace desarrollado en TypeScript para el curso de Arquitectura de Software.</li>
+            </ul>
+          </div>
+          <hr>
+          <div class="project-card">
+            <h3><a href="https://github.com/AlexisAyala811/arquitectura-hexagonal-lab12" target="_blank">Arquitectura Hexagonal (Lab 12)</a></h3>
+            <ul>
+              <li>Laboratorio en Java que aplica el patrón de arquitectura hexagonal (puertos y adaptadores).</li>
+            </ul>
+          </div>
+          <hr>
+          <div class="project-card">
+            <h3><a href="https://github.com/AlexisAyala811/Mikuy" target="_blank">Mikuy</a></h3>
+            <ul>
+              <li>Proyecto desarrollado en Python.</li>
+            </ul>
+          </div>
+    </div>
+    </section>
+    <div style="clear:both;"></div>
+
+    <!-- Recommendations -->
+    <section id="recommendations">
+      <h2>Recomendaciones</h2>
+      <div style="clear:both;"></div>
+      <div class="all_recommendations" id="all_recommendations">
+        <div class="recommendation">
+          <span>&#8220;</span>
+          Alexis aprende muy rápido y entiende con facilidad los conceptos clave del desarrollo web.
+          Tiene una gran actitud, trabaja muy bien en equipo y siempre propone ideas para mejorar el proyecto.
+          <span>&#8221;</span>
+        </div>
+        <div class="recommendation">
+          <span>&#8220;</span>
+          Trabajar con Alexis fue una gran experiencia. Es responsable, organizado y cuida cada detalle
+          de la interfaz. Sin duda volvería a contar con él para cualquier proyecto web futuro.
+          <span>&#8221;</span>
+        </div>
+        <div class="recommendation">
+          <span>&#8220;</span>
+          Alexis colaboró con nosotros en la primera versión de nuestro sitio web. Es comprometido,
+          resuelve problemas con creatividad y explica sus decisiones técnicas con mucha claridad.
+          <span>&#8221;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommendation Form -->
+    <section id="contact">
+      <div class="flex_center">
+        <fieldset>
+          <legend class="introduction">Deja una recomendación</legend>          
+          <input type="text" placeholder="Nombre (opcional)"> <br/>
+          <textarea id="new_recommendation" cols="500" rows="10" placeholder="Mensaje"></textarea>
+          <div class="flex_center">
+            <button id="recommend_btn" onclick="addRecommendation()">Enviar</button>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
+    <div class="iconbutton">
+      <a href="#home">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white" width="63px">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      </a>
+    </div>
+
+    <div class="popup" id="popup" class="flex_center">
+      <img src="html_finalprojimages/checkmark--outline.svg" alt="Confirmación"/>
+      <h3>¡Gracias por dejar una recomendación!</h3>
+      <button onclick="showPopup(false)">Ok</button>
+    </div>
+  </body>
+</html>
