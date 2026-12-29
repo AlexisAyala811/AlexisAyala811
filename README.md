@@ -2,7 +2,7 @@
 
 **Desarrollador web y móvil | Estudiante de Ingeniería de Sistemas en la UNSCH (Ayacucho, Perú)**
 
-- 📱 Diseñé, desarrollé y desplegué [MAÑAY](https://github.com/AlexisAyala811/mercado-mayorista-app), una app Android con API propia para mayoristas de papa
+- 📱 Creo aplicaciones web y móviles de gestión, reservas y control de productos, desde la interfaz hasta la API y la base de datos
 - 💼 Pregúntame acerca de TypeScript, React, React Native, NestJS, C# y .NET
 - 📫 Cómo contactarme: [LinkedIn](https://www.linkedin.com/in/alexis-ayala-0b6432404/)
 
