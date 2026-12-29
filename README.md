@@ -1,9 +1,9 @@
 # Hola 👋 Soy Alexis Ayala
 
-**Desarrollador web y móvil | Estudiante de Ingeniería de Sistemas en la UNSCH (Ayacucho, Perú)**
+**Desarrollador web y móvil | Análisis de datos | Estudiante de Ingeniería de Sistemas en la UNSCH (Ayacucho, Perú)**
 
 - 📱 Creo aplicaciones web y móviles de gestión, reservas y control de productos, desde la interfaz hasta la API y la base de datos
-- 💼 Pregúntame acerca de TypeScript, React, React Native, NestJS, C# y .NET
+- 💼 Pregúntame acerca de TypeScript, React, React Native, NestJS, C#, .NET, SQL y Power BI
 - 📫 Cómo contactarme: [LinkedIn](https://www.linkedin.com/in/alexis-ayala-0b6432404/)
 
 ## 🚀 Mis proyectos
@@ -28,6 +28,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
